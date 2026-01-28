@@ -7,21 +7,21 @@ Este proyecto es un laboratorio práctico para migrar un portal de acceso en **P
 ## 📂 Estructura del proyecto
 
 login_ssr/                     # Carpeta principal del proyecto Flask
-├── login_ssr.py               # Aplicación Flask principal (SSR)
-├── requirements.txt           # Dependencias del proyecto
-├── README.md                  # Documentación del laboratorio
-├── .gitignore                 # Archivos ignorados por Git (venv/, .env, etc.)
-├── .env.example               # Variables de entorno de ejemplo (sin credenciales)
-├── .env                       # Variables reales (NO subir a GitHub)
-├── venv/                      # Entorno virtual de Python (ignorado en Git)
-├── templates/                 # Plantillas HTML renderizadas por Flask
-│   └── login.html             # Página de login (SSR)
-├── static/                    # Archivos estáticos (CSS, JS, imágenes)
-│   └── css/
-│   └── js/
-├── nginx.conf                 # Configuración de Nginx para proxy inverso
-└── systemd/                   # Servicios del sistema
-    └── loginapp.service       # Servicio systemd para Gunicorn
+- ├── login_ssr.py               # Aplicación Flask principal (SSR)
+- ├── requirements.txt           # Dependencias del proyecto
+- ├── README.md                  # Documentación del laboratorio
+- ├── .gitignore                 # Archivos ignorados por Git (venv/, .env, etc.)
+- ├── .env.example               # Variables de entorno de ejemplo (sin credenciales)
+- ├── .env                       # Variables reales (NO subir a GitHub)
+- ├── venv/                      # Entorno virtual de Python (ignorado en Git)
+- ├── templates/                 # Plantillas HTML renderizadas por Flask
+ - └── login.html             # Página de login (SSR)
+- ├── static/                    # Archivos estáticos (CSS, JS, imágenes)
+ - └── css/
+ - └── js/
+- ├── nginx.conf                 # Configuración de Nginx para proxy inverso
+- └── systemd/                   # Servicios del sistema
+ - └── loginapp.service       # Servicio systemd para Gunicorn
 
 ---
 
