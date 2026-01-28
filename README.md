@@ -1,8 +1,8 @@
 # 🚀 Laboratorio AWS: EC2 + RDS + Flask + Gunicorn + Nginx
-
+---
 Este proyecto es un laboratorio práctico para migrar un portal de acceso en **PHP** a una aplicación **Flask** en **AWS EC2**, conectada a una base de datos **RDS MySQL**, usando **Gunicorn** como servidor WSGI y **Nginx** como proxy inverso.
 
----
+
 
 ## 📂 Estructura del proyecto
 
@@ -15,13 +15,13 @@ login_ssr/                     # Carpeta principal del proyecto Flask
 - ├── .env                       # Variables reales (NO subir a GitHub)
 - ├── venv/                      # Entorno virtual de Python (ignorado en Git)
 - ├── templates/                 # Plantillas HTML renderizadas por Flask
- - └── login.html             # Página de login (SSR)
+  - └── login.html             # Página de login (SSR)
 - ├── static/                    # Archivos estáticos (CSS, JS, imágenes)
- - └── css/
- - └── js/
+  - └── css/
+  - └── js/
 - ├── nginx.conf                 # Configuración de Nginx para proxy inverso
 - └── systemd/                   # Servicios del sistema
- - └── loginapp.service       # Servicio systemd para Gunicorn
+  - └── loginapp.service       # Servicio systemd para Gunicorn
 
 ---
 
